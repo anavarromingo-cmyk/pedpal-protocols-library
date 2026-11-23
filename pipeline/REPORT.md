@@ -1,4 +1,4 @@
-# Informe de actualización — 2026-11-16
+# Informe de actualización — 2026-11-23
 
 - Protocolos en catálogo: **33** (web: 33, PDFs en mediateca: 75)
 - Pasajes indexados: 1996 · fármacos detectados: 152 · figuras: 163 (11.8 MB)
